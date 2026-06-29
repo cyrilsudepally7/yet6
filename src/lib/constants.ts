@@ -17,13 +17,13 @@ export const PRACTICE_INFO = {
   
   // Location
   location: {
-    street: "1013 Long Prairie Road, #103",
+    street: "4325 Windsor Centre Trail, Suite 500",
     city: "Flower Mound",
     state: "Texas",
-    zip: "75022",
+    zip: "75028",
     country: "United States",
-    fullAddress: "1013 Long Prairie Road, #103, Flower Mound, Texas 75022",
-    mapQuery: "1013 Long Prairie Road, #103 Flower Mound, Texas 75022, United States",
+    fullAddress: "4325 Windsor Centre Trail, Suite 500, Flower Mound, Texas 75028",
+    mapQuery: "4325 Windsor Centre Trail, Suite 500 Flower Mound, TX 75028, United States",
   },
   
   // Contact
